@@ -1,4 +1,4 @@
-
+# Privacy Policy
 Processing of personal data takes place in accordance with the General Data Protection Regulation (GDPR) and the Danish Data Protection Act.
 
 ## Data Controller
